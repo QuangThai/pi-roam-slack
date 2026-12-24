@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "piroam.slack",
+	"version": "0.1.0",
+	"title": "Slack",
+	"description": "A bot that answers people in Slack: each channel a session, each question answered in its thread, each follow-up thread a subagent.",
+	"icon": "forum"
+}

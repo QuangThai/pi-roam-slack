@@ -1,0 +1,44 @@
+{
+	"display_information": {
+		"name": "pi-roam-slack"
+	},
+	"features": {
+		"bot_user": {
+			"display_name": "pi-roam-slack",
+			"always_online": false
+		}
+	},
+	"oauth_config": {
+		"scopes": {
+			"bot": [
+				"app_mentions:read",
+				"channels:history",
+				"channels:read",
+				"chat:write",
+				"files:read",
+				"files:write",
+				"groups:history",
+				"groups:read",
+				"reactions:write",
+				"users:read"
+			]
+		}
+	},
+	"settings": {
+		"event_subscriptions": {
+			"bot_events": [
+				"app_mention",
+				"channel_archive",
+				"channel_left",
+				"channel_rename",
+				"group_archive",
+				"group_left",
+				"group_rename",
+				"member_joined_channel"
+			]
+		},
+		"org_deploy_enabled": true,
+		"socket_mode_enabled": true,
+		"token_rotation_enabled": false
+	}
+}
